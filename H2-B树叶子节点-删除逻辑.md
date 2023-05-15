@@ -1,4 +1,4 @@
-      B树叶子节点 删除逻辑  
+
              case REMOVE: {
                         if (index < 0) {
                             if(!locked && rootReference != getRoot()) {

@@ -62,7 +62,7 @@ start replacePage path.index:0; path.page: page id: 313,page_type: org.h2.mvstor
 replacePage index:0; replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [169,021,]; child   :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]<br />
 end replacePage  replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [832,021,]<br />
 end remove key 3 ,replacePage************  current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]<br />
-
+![](https://github.com/jeanter/H2ResearchNote/blob/main/btree_del3.jpg)
 
 remove key 1  p.getTotalCount() == 1  current p info :page id: 056,page_type: org.h2.mvstore.Page$Leaf;keys: [1]<br />
 remove key keyCount <= 1   1,keyCount : 1; current p info :page id: 201,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [056,021,]<br />

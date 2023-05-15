@@ -53,3 +53,11 @@
 remove key 5  p.getTotalCount() == 1  current p info :page id: 776,page_type: org.h2.mvstore.Page$Leaf;keys: [5]
 start***** remove key 5 ,current p info :page id: 283,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3, 5];children id: [832,560,776,]
 end***** remove key 5 ,current p info :page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,560,]
+
+remove key 3  p.getTotalCount() == 1  current p info :page id: 024,page_type: org.h2.mvstore.Page$Leaf;keys: [3]
+remove key keyCount <= 1   3,keyCount : 1; current p info :page id: 169,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,024,]
+ remove key no remove 3 ,current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]
+start replacePage path.index:0; path.page: page id: 313,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [169,021,]; page   :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]
+replacePage index:0; replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [169,021,]; child   :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]
+end replacePage  replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [832,021,]
+end remove key 3 ,replacePage************  current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]

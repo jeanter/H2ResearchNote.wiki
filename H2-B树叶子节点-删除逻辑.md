@@ -54,6 +54,7 @@ remove key 5  p.getTotalCount() == 1  current p info :page id: 776,page_type: or
 start***** remove key 5 ,current p info :page id: 283,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3, 5];children id: [832,560,776,]
 end***** remove key 5 ,current p info :page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,560,]
 
+删除当前叶子节点只有一个元素，并且父节点只有一个元素，（两个child），这个时候，父节点的另一个child节点变成当前的父节点.
 remove key 3  p.getTotalCount() == 1  current p info :page id: 024,page_type: org.h2.mvstore.Page$Leaf;keys: [3]
 remove key keyCount <= 1   3,keyCount : 1; current p info :page id: 169,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,024,]
  remove key no remove 3 ,current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]

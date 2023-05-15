@@ -1,6 +1,6 @@
         CursorPos<K,V> pos = CursorPos.traverseDown(rootPage, key);
       /** 此方法通过rootPage查找到指定key所在的leafPage,每一次进入到下个节点，通过CursorPos保持父节点和当前节点，
-          子节点的index,从而保存整个查找路径上的全部接口信息
+          子节点的index,从而保存整个查找路径上的全部节点路径信息
   
      * Searches for a given key and creates a breadcrumb trail through a B-tree
      * rooted at a given Page. Resulting path starts at "insertion point" for a

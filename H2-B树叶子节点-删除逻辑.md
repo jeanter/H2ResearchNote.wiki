@@ -76,3 +76,6 @@ page id: 880,page_type: org.h2.mvstore.Page$Leaf;keys: [9, 10]
 page id: 672,page_type: org.h2.mvstore.Page$Leaf;keys: [11, 12]
 page id: 466,page_type: org.h2.mvstore.Page$Leaf;keys: [13, 14, 15, 16]
 ![](https://github.com/jeanter/H2ResearchNote/blob/main/btree_del7.jpg)
+
+删除key 1后  ，再添加1 
+https://github.com/jeanter/H2ResearchNote/blob/main/breee_add1.jpg

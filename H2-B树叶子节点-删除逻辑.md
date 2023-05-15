@@ -62,3 +62,15 @@ start replacePage path.index:0; path.page: page id: 313,page_type: org.h2.mvstor
 replacePage index:0; replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [169,021,]; child   :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]
 end replacePage  replacement: page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [832,021,]
 end remove key 3 ,replacePage************  current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]
+
+
+remove key 1  p.getTotalCount() == 1  current p info :page id: 056,page_type: org.h2.mvstore.Page$Leaf;keys: [1]
+remove key keyCount <= 1   1,keyCount : 1; current p info :page id: 201,page_type: org.h2.mvstore.Page$NonLeaf;keys: [7];children id: [056,021,]
+ remove key no remove 1 ,current p info :page id: 021,page_type: org.h2.mvstore.Page$NonLeaf;keys: [9, 11, 13];children id: [152,880,672,466,]
+end replacePage  replacement: page id: 021,page_type: org.h2.mvstore.Page$NonLeaf;keys: [9, 11, 13];children id: [152,880,672,466,]
+end remove key 1 ,replacePage************  current p info :page id: 021,page_type: org.h2.mvstore.Page$NonLeaf;keys: [9, 11, 13];children id: [152,880,672,466,]
+page id: 021,page_type: org.h2.mvstore.Page$NonLeaf;keys: [9, 11, 13];children id: [152,880,672,466,]
+page id: 152,page_type: org.h2.mvstore.Page$Leaf;keys: [7, 8]
+page id: 880,page_type: org.h2.mvstore.Page$Leaf;keys: [9, 10]
+page id: 672,page_type: org.h2.mvstore.Page$Leaf;keys: [11, 12]
+page id: 466,page_type: org.h2.mvstore.Page$Leaf;keys: [13, 14, 15, 16]

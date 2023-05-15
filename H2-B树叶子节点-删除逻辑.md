@@ -53,7 +53,7 @@
 remove key 5  p.getTotalCount() == 1  current p info :page id: 776,page_type: org.h2.mvstore.Page$Leaf;keys: [5]  <br />
 start***** remove key 5 ,current p info :page id: 283,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3, 5];children id: [832,560,776,] <br />
 end***** remove key 5 ,current p info :page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,560,] <br />
-## 删除一个叶子节点 叶子节点只有一个key,删除叶子节点(在父节点的child[]中删除)，并且一并删除父节点对应的key  <br />
+## 删除一个叶子节点 叶子节点只有一个key,先删除叶子节点(在父节点的child[]中删除)，并且一并删除父节点对应的key  <br />
 ![](https://github.com/jeanter/H2ResearchNote/blob/main/btree_del5.jpg)
 
 ## 删除当前叶子节点只有一个元素，并且父节点只有一个元素，（两个child），这个时候，父节点的另一个child节点变成当前的父节点. <br />

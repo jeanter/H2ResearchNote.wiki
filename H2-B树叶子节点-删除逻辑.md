@@ -54,10 +54,10 @@ remove key 5  p.getTotalCount() == 1  current p info :page id: 776,page_type: or
 start***** remove key 5 ,current p info :page id: 283,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3, 5];children id: [832,560,776,] <br />
 end***** remove key 5 ,current p info :page id: 0,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,560,] <br />
 ### 便于图形观察，将h2的keysPerPage设置为4，即每个page4个key 
-## 删除一个叶子节点 叶子节点只有一个key,先删除叶子节点(在父节点的child[]中删除)，并且一并删除父节点对应的key  <br />
+### 删除一个叶子节点 叶子节点只有一个key,先删除叶子节点(在父节点的child[]中删除)，并且一并删除父节点对应的key  <br />
 ![](https://github.com/jeanter/H2ResearchNote/blob/main/btree_del5_1.jpg)
 
-## 删除当前叶子节点只有一个元素，并且父节点只有一个元素，（两个child），这个时候，父节点的另一个child节点变成当前的父节点. <br />
+### 删除当前叶子节点只有一个元素，并且父节点只有一个元素，（两个child），这个时候，父节点的另一个child节点变成当前的父节点. <br />
 remove key 3  p.getTotalCount() == 1  current p info :page id: 024,page_type: org.h2.mvstore.Page$Leaf;keys: [3] <br />
 remove key keyCount <= 1   3,keyCount : 1; current p info :page id: 169,page_type: org.h2.mvstore.Page$NonLeaf;keys: [3];children id: [832,024,]<br />
  remove key no remove 3 ,current p info :page id: 832,page_type: org.h2.mvstore.Page$Leaf;keys: [1, 2]<br />
@@ -77,8 +77,8 @@ page id: 152,page_type: org.h2.mvstore.Page$Leaf;keys: [7, 8]<br />
 page id: 880,page_type: org.h2.mvstore.Page$Leaf;keys: [9, 10]<br />
 page id: 672,page_type: org.h2.mvstore.Page$Leaf;keys: [11, 12]<br />
 page id: 466,page_type: org.h2.mvstore.Page$Leaf;keys: [13, 14, 15, 16]<br />
-## 删除key 1后 根节点的最后一个叶子节点变成跟节点 <br />
+### 删除key 1后 根节点的最后一个叶子节点变成跟节点 <br />
 ![](https://github.com/jeanter/H2ResearchNote/blob/main/btree_del7.jpg)
 
-## 删除key 1后  ，再添加1 
+### 删除key 1后  ，再添加1 
 ![](https://github.com/jeanter/H2ResearchNote/blob/main/breee_add1.jpg)
